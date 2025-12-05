@@ -10,7 +10,7 @@ public class RepozytoriumPrzepisow {
         przepisy.add(new Przepis("ciastka francuskie" , "ciasteczka",R.drawable.ciastka_francuskie, "jaja , czekolada , borówki" , "opis"));
         przepisy.add(new Przepis("ciastka" , "ciasteczka",R.drawable.ciastkajpg, "jaja , czekolada , borówki" , "opis"));
         przepisy.add(new Przepis("deser z truskawkami" , "ciasteczka",R.drawable.deser_t, "jaja , czekolada , borówki" , "opis"));
-        przepisy.add(new Przepis("sernik" , "ciasto",R.drawable.sernik, "jaja , czekolada , borówki" , "opis"));
+        przepisy.add(new Przepis("sernik" , "git",R.drawable.sernik, "jaja , czekolada , borówki" , "opis"));
         przepisy.add(new Przepis("kakao" , "napoj",R.drawable.kakao, "jaja , czekolada , borówki" , "opis"));
         przepisy.add(new Przepis("deser z truskawkami" , "ciasteczka",R.drawable.deser_t, "jaja , czekolada , borówki" , "opis"));
     }
