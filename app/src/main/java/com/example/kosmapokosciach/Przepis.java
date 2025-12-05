@@ -58,6 +58,7 @@ public class Przepis {
     public String getOpis() {
         return opis;
     }
+    private int indeks;
 
     public void setOpis(String opis) {
         this.opis = opis;
